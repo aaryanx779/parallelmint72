@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    background-color: #0f172a; /* Deeper, richer dark slate background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Clean modern font */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Centers the entire scoreboard vertically on the screen */
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1e293b; /* A lighter card background to anchor the sections */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+    min-width: 500px;
+}
+
+/* New wrapper style to center everything inside Home and Guest columns */
+.container > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centers headings, scoreboards, and buttons horizontally */
+    text-align: center;
+}
+
+.heading {
+    color: #94a3b8; /* Muted silver/gray for a professional dashboard look */
+    font-size: 24px;
+    letter-spacing: 2px; /* Gives it an athletic, premium feel */
+    margin-bottom: 15px;
+}
+
+.score {
+    background-color: #000000;
+    padding: 10px 30px;
+    border-radius: 12px;
+    min-width: 120px; /* Keeps the score box a consistent shape if the score is 1 or 99 */
+    box-shadow: inset 0 0 15px rgba(242, 70, 95, 0.2); /* Soft inner neon glow */
+    margin-bottom: 20px;
+}
+
+#score-home, #score-guest {
+    color: #f43f5e; /* Vibrant, bright scoreboard red */
+    font-size: 72px; /* Slightly larger for impact */
+    font-weight: bold;
+    font-family: monospace; /* Gives a retro digital numeric look */
+    margin: 0; /* Reset margins to allow the padding to control the space */
+}
+
+/* Button Group Container (Optional styling placeholder) */
+button {
+    color: #94a3b8;
+    border: 2px solid #475569;
+    background-color: transparent;
+    font-size: 16px;
+    font-weight: bold;
+    width: 50px; /* Makes buttons perfectly uniform and square-ish */
+    height: 50px;
+    margin: 5px;
+    border-radius: 50%; /* Rounded circular buttons look incredibly clean */
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Beautiful hover state for interactivity */
+button:hover {
+    color: #ffffff;
+    border-color: #f43f5e;
+    background-color: rgba(242, 70, 95, 0.1);
+    transform: translateY(-2px); /* Subtle click-me lift */
+}
+
+/* Distinct active press state */
+button:active {
+    transform: translateY(1px);
+}
